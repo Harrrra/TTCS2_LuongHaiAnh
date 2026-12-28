@@ -5,7 +5,7 @@
 - **Sinh viên:** Lương Hải Anh – DT070102
 - **Môn học:** Thực tập cơ sở 2
 - **Giảng viên hướng dẫn:** ThS. Nguyễn Thanh Ngọc
-- **Kit theo báo cáo:** Digilent Arty A7-35T
+- **Kit theo báo cáo:** Digilent Arty A7-100T
 
 📄 **[Mở báo cáo đề tài (PDF)](<Báo cáo đề tài/FFT_VGA.pdf>)**
 
